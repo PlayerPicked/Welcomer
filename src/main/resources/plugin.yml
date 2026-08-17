@@ -1,0 +1,6 @@
+name: mc-Welcomer
+version: '1.0.0'
+main: com.mongenscave.mcwelcomer.McWelcomer
+api-version: '1.21'
+authors: [ kxtsoo ]
+folia-supported: true
