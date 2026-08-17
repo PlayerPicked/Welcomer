@@ -1,0 +1,71 @@
+settings:
+  join:
+    enabled: true
+    only-first-join: true
+
+    broadcast:
+      enabled: true
+      messages:
+        - "&8&m                                        "
+        - "&#FF8A65&lWELCOME &8» &f{player} &7joined the server for the first time!"
+        - "&7Greet them with &f/welcome &7in the next &f{duration}&7."
+        - "&8&m                                        "
+
+      sound:
+        enabled: true
+        type: "entity.player.levelup"
+        volume: 1.0
+        pitch: 1.0
+
+    personal:
+      enabled: true
+      messages:
+        - "&aWelcome to the server, &f{player}&a!"
+        - "&7There are &f{online} &7players online right now."
+
+      title:
+        enabled: true
+        title: "&#FF8A65&lWELCOME"
+        subtitle: "&f{player}"
+        fade-in: 10
+        stay: 60
+        fade-out: 10
+
+    commands: [ ]
+
+  welcome:
+    enabled: true
+
+    duration: 2m
+
+    self-welcome: false
+    only-new-players: true
+
+    cooldown: 10s
+    cancel-on-quit: true
+
+    variants:
+      - "Hello {player}, welcome to the server!"
+      - "Welcome {player}, enjoy your stay!"
+      - "Hey {player}, glad to have you here!"
+      - "Welcome aboard, {player}!"
+
+    sound:
+      enabled: true
+      type: "entity.experience_orb.pickup"
+      volume: 1.0
+      pitch: 1.2
+
+    reward:
+      enabled: false
+
+      # (0 = unlimited)
+      limit: 0
+
+      commands:
+        - "eco give {welcomer} 50"
+
+update-checker:
+  enabled: true
+
+version: 1

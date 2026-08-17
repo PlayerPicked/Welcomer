@@ -8,7 +8,7 @@ import org.jetbrains.annotations.NotNull;
 
 @UtilityClass
 public class LoggerUtils {
-    private final Logger logger = LogManager.getLogger("McAFKZone");
+    private final Logger logger = LogManager.getLogger("McWelcomer");
 
     public void info(@NotNull String msg, @NotNull Object... objs) {
         logger.info(msg, objs);

@@ -3,6 +3,7 @@ package com.mongenscave.mcwelcomer;
 import com.github.Anon8281.universalScheduler.UniversalScheduler;
 import com.github.Anon8281.universalScheduler.scheduling.schedulers.TaskScheduler;
 import com.mongenscave.mcwelcomer.config.Config;
+import com.mongenscave.mcwelcomer.service.WelcomeService;
 import com.mongenscave.mcwelcomer.utils.LoggerUtils;
 import com.mongenscave.mcwelcomer.utils.RegisterUtils;
 import dev.dejvokep.boostedyaml.dvs.versioning.BasicVersioning;
@@ -23,6 +24,7 @@ public final class McWelcomer extends ZapperJavaPlugin {
     @Getter private static TaskScheduler scheduler;
 
     @Getter private Config language;
+    @Getter private WelcomeService welcomeService;
     Config config;
 
     @Override
@@ -35,6 +37,9 @@ public final class McWelcomer extends ZapperJavaPlugin {
     public void onEnable() {
         initializeComponents();
 
+        welcomeService = new WelcomeService();
+        welcomeService.start();
+
         RegisterUtils.registerCommands();
         RegisterUtils.registerListeners();
 
@@ -43,6 +48,7 @@ public final class McWelcomer extends ZapperJavaPlugin {
 
     @Override
     public void onDisable() {
+        if (welcomeService != null) welcomeService.stop();
     }
 
     public Config getConfiguration() {

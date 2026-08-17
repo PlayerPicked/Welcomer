@@ -1,0 +1,20 @@
+prefix: "&#FF8A65&lWELCOME &8» &r"
+
+messages:
+  reload: "%prefix%&aThe configuration has been reloaded."
+  update-available: "%prefix%&eA new version is available: &f{version}"
+  no-permission: "%prefix%&cYou are not allowed to do that."
+  player-required: "%prefix%&cThis command can only be used by a player."
+  player-not-found: "%prefix%&cPlayer not found."
+  missing-argument: "%prefix%&cMissing argument: &f{argument}"
+
+  welcome-disabled: "%prefix%&cThe welcome system is currently disabled."
+  welcome-no-newcomer: "%prefix%&cThere is nobody to welcome right now."
+  welcome-expired: "%prefix%&f{player} &chas already been welcomed by everyone, the window is closed."
+  welcome-self: "%prefix%&cYou cannot welcome yourself."
+  welcome-already: "%prefix%&cYou have already welcomed &f{player}&c."
+  welcome-cooldown: "%prefix%&cWait &f{time} &cbefore welcoming again."
+  welcome-reward: "%prefix%&aThanks for welcoming &f{player}&a!"
+  welcome-thanks: "%prefix%&f{welcomer} &awelcomed you to the server."
+
+version: 1
