@@ -1,6 +1,6 @@
-name: mc-Welcomer
+name: Welcomer
 version: '1.0.0'
-main: com.mongenscave.mcwelcomer.McWelcomer
+main: com.playerpicked.welcomer.Welcomer
 api-version: '1.21'
 authors: [ kxtsoo ]
 

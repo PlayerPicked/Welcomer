@@ -1,8 +1,8 @@
-package com.mongenscave.mcwelcomer.identifiers.keys;
+package com.playerpicked.welcomer.identifiers.keys;
 
-import com.mongenscave.mcwelcomer.McWelcomer;
-import com.mongenscave.mcwelcomer.config.Config;
-import com.mongenscave.mcwelcomer.processor.MessageProcessor;
+import com.playerpicked.welcomer.Welcomer;
+import com.playerpicked.welcomer.config.Config;
+import com.playerpicked.welcomer.processor.MessageProcessor;
 import lombok.Getter;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Unmodifiable;
@@ -28,7 +28,7 @@ public enum MessageKeys {
     WELCOME_THANKS("messages.welcome-thanks");
 
     private final String path;
-    private static final Config config = McWelcomer.getInstance().getLanguage();
+    private static final Config config = Welcomer.getInstance().getLanguage();
 
     MessageKeys(@NotNull String path) {
         this.path = path;

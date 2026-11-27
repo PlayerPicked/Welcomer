@@ -1,4 +1,4 @@
-package com.mongenscave.mcwelcomer.processor;
+package com.playerpicked.welcomer.processor;
 
 import lombok.experimental.UtilityClass;
 import org.bukkit.ChatColor;

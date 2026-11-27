@@ -1,10 +1,10 @@
-package com.mongenscave.mcwelcomer.utils;
+package com.playerpicked.welcomer.utils;
 
-import com.mongenscave.mcwelcomer.McWelcomer;
-import com.mongenscave.mcwelcomer.command.WelcomeCommand;
-import com.mongenscave.mcwelcomer.command.WelcomerCommand;
-import com.mongenscave.mcwelcomer.exception.WelcomerExceptionHandler;
-import com.mongenscave.mcwelcomer.listener.PlayerListener;
+import com.playerpicked.welcomer.Welcomer;
+import com.playerpicked.welcomer.command.WelcomeCommand;
+import com.playerpicked.welcomer.command.WelcomerCommand;
+import com.playerpicked.welcomer.exception.WelcomerExceptionHandler;
+import com.playerpicked.welcomer.listener.PlayerListener;
 import lombok.experimental.UtilityClass;
 import org.bukkit.event.Listener;
 import org.jetbrains.annotations.NotNull;
@@ -13,7 +13,7 @@ import revxrsal.commands.bukkit.BukkitLamp;
 @UtilityClass
 public class RegisterUtils {
 
-    private final McWelcomer plugin = McWelcomer.getInstance();
+    private final Welcomer plugin = Welcomer.getInstance();
 
     public void registerCommands() {
         var lamp = BukkitLamp.builder(plugin)

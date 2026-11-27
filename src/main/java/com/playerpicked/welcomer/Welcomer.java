@@ -1,11 +1,11 @@
-package com.mongenscave.mcwelcomer;
+package com.playerpicked.welcomer;
 
 import com.github.Anon8281.universalScheduler.UniversalScheduler;
 import com.github.Anon8281.universalScheduler.scheduling.schedulers.TaskScheduler;
-import com.mongenscave.mcwelcomer.config.Config;
-import com.mongenscave.mcwelcomer.service.WelcomeService;
-import com.mongenscave.mcwelcomer.utils.LoggerUtils;
-import com.mongenscave.mcwelcomer.utils.RegisterUtils;
+import com.playerpicked.welcomer.config.Config;
+import com.playerpicked.welcomer.service.WelcomeService;
+import com.playerpicked.welcomer.utils.LoggerUtils;
+import com.playerpicked.welcomer.utils.RegisterUtils;
 import dev.dejvokep.boostedyaml.dvs.versioning.BasicVersioning;
 import dev.dejvokep.boostedyaml.settings.dumper.DumperSettings;
 import dev.dejvokep.boostedyaml.settings.general.GeneralSettings;
@@ -18,9 +18,9 @@ import revxrsal.zapper.ZapperJavaPlugin;
 
 import java.io.File;
 
-public final class McWelcomer extends ZapperJavaPlugin {
+public final class Welcomer extends ZapperJavaPlugin {
 
-    @Getter private static McWelcomer instance;
+    @Getter private static Welcomer instance;
     @Getter private static TaskScheduler scheduler;
 
     @Getter private Config language;
@@ -49,6 +49,7 @@ public final class McWelcomer extends ZapperJavaPlugin {
     @Override
     public void onDisable() {
         if (welcomeService != null) welcomeService.stop();
+        if (scheduler != null) scheduler.cancelTasks();
     }
 
     public Config getConfiguration() {

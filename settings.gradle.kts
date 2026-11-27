@@ -1,1 +1,1 @@
-rootProject.name = "mc-Welcomer"
+rootProject.name = "Welcomer"

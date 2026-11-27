@@ -1,4 +1,4 @@
-package com.mongenscave.mcwelcomer.identifiers;
+package com.playerpicked.welcomer.identifiers;
 
 public enum WelcomeResult {
     SUCCESS,

@@ -1,21 +1,21 @@
-package com.mongenscave.mcwelcomer.command;
+package com.playerpicked.welcomer.command;
 
-import com.mongenscave.mcwelcomer.McWelcomer;
-import com.mongenscave.mcwelcomer.identifiers.keys.MessageKeys;
+import com.playerpicked.welcomer.Welcomer;
+import com.playerpicked.welcomer.identifiers.keys.MessageKeys;
 import org.bukkit.command.CommandSender;
 import org.jetbrains.annotations.NotNull;
 import revxrsal.commands.annotation.Command;
 import revxrsal.commands.annotation.Subcommand;
 import revxrsal.commands.bukkit.annotation.CommandPermission;
 
-@Command("mcwelcomer")
-@CommandPermission("mcwelcomer.admin")
+@Command("welcomer")
+@CommandPermission("welcomer.admin")
 @SuppressWarnings("unused")
 public final class WelcomerCommand {
 
     @Subcommand("reload")
     public void reload(@NotNull CommandSender sender) {
-        McWelcomer plugin = McWelcomer.getInstance();
+        Welcomer plugin = Welcomer.getInstance();
 
         plugin.getConfiguration().reload();
         plugin.getLanguage().reload();

@@ -1,7 +1,7 @@
-package com.mongenscave.mcwelcomer.listener;
+package com.playerpicked.welcomer.listener;
 
-import com.mongenscave.mcwelcomer.McWelcomer;
-import com.mongenscave.mcwelcomer.service.WelcomeService;
+import com.playerpicked.welcomer.Welcomer;
+import com.playerpicked.welcomer.service.WelcomeService;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
@@ -11,7 +11,7 @@ import org.jetbrains.annotations.NotNull;
 
 public final class PlayerListener implements Listener {
 
-    private final WelcomeService service = McWelcomer.getInstance().getWelcomeService();
+    private final WelcomeService service = Welcomer.getInstance().getWelcomeService();
 
     @EventHandler(priority = EventPriority.MONITOR)
     public void onJoin(@NotNull PlayerJoinEvent event) {

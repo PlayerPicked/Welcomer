@@ -1,8 +1,8 @@
-package com.mongenscave.mcwelcomer.identifiers.keys;
+package com.playerpicked.welcomer.identifiers.keys;
 
-import com.mongenscave.mcwelcomer.McWelcomer;
-import com.mongenscave.mcwelcomer.config.Config;
-import com.mongenscave.mcwelcomer.processor.MessageProcessor;
+import com.playerpicked.welcomer.Welcomer;
+import com.playerpicked.welcomer.config.Config;
+import com.playerpicked.welcomer.processor.MessageProcessor;
 import dev.dejvokep.boostedyaml.block.implementation.Section;
 import org.jetbrains.annotations.NotNull;
 
@@ -44,7 +44,7 @@ public enum ConfigKeys {
 
     UPDATE_CHECKER_ENABLED("update-checker.enabled");
 
-    private static final Config config = McWelcomer.getInstance().getConfiguration();
+    private static final Config config = Welcomer.getInstance().getConfiguration();
     private final String path;
 
     ConfigKeys(@NotNull String path) {

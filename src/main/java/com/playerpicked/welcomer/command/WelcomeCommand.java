@@ -1,9 +1,9 @@
-package com.mongenscave.mcwelcomer.command;
+package com.playerpicked.welcomer.command;
 
-import com.mongenscave.mcwelcomer.McWelcomer;
-import com.mongenscave.mcwelcomer.identifiers.keys.MessageKeys;
-import com.mongenscave.mcwelcomer.model.WelcomeResponse;
-import com.mongenscave.mcwelcomer.utils.TimeUtils;
+import com.playerpicked.welcomer.Welcomer;
+import com.playerpicked.welcomer.identifiers.keys.MessageKeys;
+import com.playerpicked.welcomer.model.WelcomeResponse;
+import com.playerpicked.welcomer.utils.TimeUtils;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -15,9 +15,9 @@ import revxrsal.commands.bukkit.annotation.CommandPermission;
 public final class WelcomeCommand {
 
     @Command("welcome")
-    @CommandPermission("mcwelcomer.welcome")
+    @CommandPermission("welcomer.welcome")
     public void welcome(@NotNull Player player, @Optional @Nullable Player target) {
-        WelcomeResponse response = McWelcomer.getInstance().getWelcomeService().welcome(player, target);
+        WelcomeResponse response = Welcomer.getInstance().getWelcomeService().welcome(player, target);
 
         String message = switch (response.result()) {
             case SUCCESS -> "";

@@ -1,4 +1,4 @@
-package com.mongenscave.mcwelcomer.utils;
+package com.playerpicked.welcomer.utils;
 
 import lombok.experimental.UtilityClass;
 import org.jetbrains.annotations.NotNull;

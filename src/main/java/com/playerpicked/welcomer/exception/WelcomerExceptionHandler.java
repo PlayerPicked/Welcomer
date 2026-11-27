@@ -1,6 +1,6 @@
-package com.mongenscave.mcwelcomer.exception;
+package com.playerpicked.welcomer.exception;
 
-import com.mongenscave.mcwelcomer.identifiers.keys.MessageKeys;
+import com.playerpicked.welcomer.identifiers.keys.MessageKeys;
 import org.jetbrains.annotations.NotNull;
 import revxrsal.commands.bukkit.actor.BukkitCommandActor;
 import revxrsal.commands.bukkit.exception.BukkitExceptionHandler;

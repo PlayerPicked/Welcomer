@@ -7,7 +7,7 @@ settings:
       enabled: true
       messages:
         - "&8&m                                        "
-        - "&#FF8A65&lWELCOME &8» &f{player} &7joined the server for the first time!"
+        - "&#FF8A65&lWELCOME &8» &f{player} &7joined the server for the first time! &8(&f#{number}&8)"
         - "&7Greet them with &f/welcome &7in the next &f{duration}&7."
         - "&8&m                                        "
 
@@ -59,7 +59,6 @@ settings:
     reward:
       enabled: false
 
-      # (0 = unlimited)
       limit: 0
 
       commands:

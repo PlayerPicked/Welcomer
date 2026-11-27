@@ -5,7 +5,7 @@ plugins {
     id("io.freefair.lombok") version("8.11")
 }
 
-group = "com.mongenscave"
+group = "com.playerpicked"
 version = "1.0.0"
 
 repositories {
@@ -50,7 +50,7 @@ tasks.withType<ProcessResources> {
 
 zapper {
     libsFolder = "libs"
-    relocationPrefix = "com.mongenscave.mcwelcomer"
+    relocationPrefix = "com.playerpicked.welcomer"
 
     repositories {
         includeProjectRepositories()

@@ -1,6 +1,6 @@
-package com.mongenscave.mcwelcomer.model;
+package com.playerpicked.welcomer.model;
 
-import com.mongenscave.mcwelcomer.identifiers.WelcomeResult;
+import com.playerpicked.welcomer.identifiers.WelcomeResult;
 import org.jetbrains.annotations.NotNull;
 
 public record WelcomeResponse(@NotNull WelcomeResult result, @NotNull String player, long cooldown) {
